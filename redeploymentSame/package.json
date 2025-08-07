@@ -13,6 +13,6 @@
     "truffle": "^5.1.9"
   },
   "devDependencies": {
-    "solhint": "^1.4.0"
+    "solhint": "^6.0.0"
   }
 }
