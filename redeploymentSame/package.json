@@ -9,7 +9,7 @@
   "author": "Martinet Lee",
   "license": "ISC",
   "dependencies": {
-    "ganache-cli": "^6.9.0",
+    "ganache-cli": "^6.12.2",
     "truffle": "^5.1.9"
   },
   "devDependencies": {
